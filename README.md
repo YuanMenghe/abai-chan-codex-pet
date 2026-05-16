@@ -1,32 +1,41 @@
-# 阿白酱 Codex Pet
+# Abai Chan Codex Pet | 阿白酱 Codex 桌面宠物
 
-阿白酱是一个可以放进 Codex 的自定义桌面宠物。这个仓库包含可直接安装的宠物文件、预览图和 zip 安装包。
+Abai Chan is a cute animated custom pet for Codex. It is ready to install, easy to share, and built as a small white AI coding companion with a complete spritesheet package.
 
-![阿白酱预览](assets/preview.png)
+阿白酱是一个可直接安装到 Codex 的自定义桌面宠物。它是一只穿着蓝色背带裤、软乎乎的白色小伙伴，适合用作 Codex pet、桌面陪伴宠物、AI coding companion 或自定义 animated pet 示例。
 
-## 文件结构
+Keywords: `codex pet`, `custom pet`, `desktop pet`, `animated pet`, `AI coding companion`, `spritesheet`, `Codex custom pet`
 
-```text
-pets/
-  abai-chan-uploaded/
-    pet.json
-    spritesheet.webp
-assets/
-  preview.png
-  spritesheet-preview.png
-release/
-  abai-chan-uploaded.zip
-```
+![Abai Chan Codex Pet preview | 阿白酱预览](assets/preview.png)
 
-## 安装方式
+## Why This Pet | 项目亮点
 
-1. 下载 `release/abai-chan-uploaded.zip`。
-2. 解压后，把里面的 `abai-chan-uploaded` 文件夹放到你的 Codex 宠物目录。
+- Ready-to-install Codex pet package.
+- Includes `pet.json`, `spritesheet.webp`, preview images, and a zip release.
+- Uses a full `1536x1872` animated spritesheet with `8 x 9` cells.
+- Designed for public sharing on GitHub.
+
+- 可直接安装到 Codex 宠物目录。
+- 已包含 `pet.json`、`spritesheet.webp`、预览图和 zip 安装包。
+- 使用完整 `1536x1872` 动画 spritesheet，规格为 `8 x 9` 格。
+- 仓库结构适合公开分享、二次参考和快速安装。
+
+## Quick Install | 快速安装
+
+1. Download [`release/abai-chan-uploaded.zip`](release/abai-chan-uploaded.zip).
+2. Unzip it.
+3. Move the `abai-chan-uploaded` folder into your Codex pets directory.
+4. Restart Codex and select Abai Chan from the pet picker.
+
+1. 下载 [`release/abai-chan-uploaded.zip`](release/abai-chan-uploaded.zip)。
+2. 解压 zip 文件。
+3. 把 `abai-chan-uploaded` 文件夹放进你的 Codex 宠物目录。
+4. 重启 Codex，然后在宠物选择入口里启用阿白酱。
 
 Windows:
 
 ```text
-C:\Users\<你的用户名>\.codex\pets\abai-chan-uploaded\
+C:\Users\<your-name>\.codex\pets\abai-chan-uploaded\
 ```
 
 macOS / Linux:
@@ -35,8 +44,7 @@ macOS / Linux:
 ~/.codex/pets/abai-chan-uploaded/
 ```
 
-3. 重启 Codex。
-4. 在 Codex 的宠物选择入口里启用阿白酱。
+The final folder should look like this:
 
 最终目录应当长这样：
 
@@ -48,17 +56,54 @@ macOS / Linux:
       spritesheet.webp
 ```
 
-## 完整 Spritesheet 预览
+## Repository Structure | 仓库结构
 
-![阿白酱 spritesheet](assets/spritesheet-preview.png)
+```text
+pets/
+  abai-chan-uploaded/
+    pet.json
+    spritesheet.webp
+assets/
+  preview.png
+  spritesheet-preview.png
+release/
+  abai-chan-uploaded.zip
+README.md
+```
 
-## 宠物信息
+## Spritesheet Preview | Spritesheet 预览
+
+![Abai Chan spritesheet preview | 阿白酱 spritesheet](assets/spritesheet-preview.png)
+
+## Pet Metadata | 宠物信息
 
 - ID: `abai-chan-uploaded`
-- 显示名: 阿白酱
-- 描述: A soft white smiling Codex companion in blue overalls, based on the uploaded pose sheets.
-- Spritesheet: `1536x1872`, 8 columns x 9 rows, each cell `192x208`
+- Display name: `阿白酱`
+- Description: A soft white smiling Codex companion in blue overalls, based on the uploaded pose sheets.
+- Spritesheet: `1536x1872`
+- Grid: `8` columns x `9` rows
+- Cell size: `192x208`
+- Install package: [`release/abai-chan-uploaded.zip`](release/abai-chan-uploaded.zip)
 
-## 备注
+## Recommended GitHub Topics | 推荐 GitHub Topics
 
-这个仓库主要用于分享和安装阿白酱 Codex Pet。当前没有附加开源许可证；如需二次分发、修改或商用，请先获得作者许可。
+To make this project easier to discover, add these topics in the GitHub repository settings:
+
+建议在 GitHub 仓库页面添加以下 Topics，方便别人搜索 pet、Codex pet 或 animated pet 时发现这个项目：
+
+```text
+codex
+codex-pet
+custom-pet
+desktop-pet
+animated-pet
+spritesheet
+ai-companion
+coding-companion
+```
+
+## License | 许可说明
+
+No open-source license is attached yet. Please ask the author before redistributing, modifying, or using this pet commercially.
+
+当前仓库暂未附加开源许可证。如需二次分发、修改或商用，请先获得作者许可。
